@@ -1,8 +1,8 @@
 Title: In-store Food-ordering System
 Team Member details:
-Coco Li kl3267@nyu.edu
-Sirui Wang sw5546@nyu.edu
-Annabella Lee pl2220@nyu.edu
+Coco Li
+Sirui Wang
+Annabella Lee
 
 Description of project: 
 In-store food ordering system accepted orders from customers in the store location. Customers are able to pick in store dinning or takeouts based on their needs. Takeouts will add additional fee to the total bill amount at checkout. The menu itself is getting loaded in the system by having a file(.txt) from which the program will read the menu item and store it in the application. Customers are required to select the size of the items on the menu before putting them into the cart, selecting items will increase the total bill amount in the cart. Menu also offers customers the option to search for specific items. Customers can search for specific items using keywords or categories and refine their search with filters for price or rating. After making their selections, they can review their shopping cart, where they have the option to edit or delete items, or reset the entire cart if needed. When ready, customers can proceed to the checkout to complete their purchase. The customers can view their purchase as a summary and choose from several payment options. They can also enter the promo code or coupons for discounts. Once the order is confirmed, the statue of the order and its time taken are shown on the screen and the customers are choose whether to print the receipt or not. After the order is complete, the customers could submit their rating on a 0 to 5 star scale and detailed feedback.
